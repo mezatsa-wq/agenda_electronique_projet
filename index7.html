@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>br jt Agenda</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style7.css" />
+</head>
+<body>
+
+    <div class="background-blur"></div>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo-box">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-calendar-days"></i>
+                </div>
+
+                <div>
+                    <h1>BRJT</h1>
+                    <span>AGENDA</span>
+                </div>
+            </div>
+
+            <ul class="menu">
+
+                <li class="active">
+                    <a href="#">
+                        <i class="fa-solid fa-house"></i>
+                        Tableau de Bord
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-regular fa-calendar"></i>
+                        Mon Agenda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Mes Tâches
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        Mes Évènements
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-regular fa-user"></i>
+                        Mes Contacts
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        Sauvegardes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-gear"></i>
+                        Paramètres
+                    </a>
+                </li>
+            </ul>
+
+        </aside>
+
+        <!-- contenue du main-->
+        <main class="main-content">
+
+            <!-- image tout en haut -->
+            <div class="top-banner">
+                <img src="hightimage.png" alt="banner">
+            </div>
+
+            <!-- hero section -->
+            <section class="hero-section">
+
+                <div class="hero-text">
+                    <h2>
+                        MAÎTRISEZ VOTRE TEMPS,<br>
+                        OPTIMISEZ VOS JOURNÉES.
+                    </h2>
+
+                    <p>
+                        Un agenda intelligent et intuitif pour gérer vos tâches,
+                        évènements et contacts avec synchronisation et sauvegardes sécurisées.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="primary-btn">
+                            COMMENCER MAINTENANT
+                        </button>
+
+                        <button class="secondary-btn">
+                            DÉCOUVRIR LES FONCTIONNALITÉS
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                       <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="calendar">
+                </div>
+
+            </section>
+
+            <!-- page CARDS -->
+            <section class="cards-section">
+
+                <h3>Page Cards</h3>
+
+                <div class="cards-grid">
+
+                    <!-- CARD 1 -->
+                    <div class="card green-card">
+
+                        <div class="card-header">
+                            <h4>SAUVEGARDE DE TÂCHES</h4>
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+
+                        <div class="task-list">
+
+                            <div class="task-item">
+                                <span><i class="fa-solid fa-check"></i> Sauvegarde des notes</span>
+                                <small>12 détails</small>
+                            </div>
+
+                            <div class="task-item">
+                                <span><i class="fa-solid fa-check"></i> Gestion des tâches</span>
+                                <small>18 détails</small>
+                            </div>
+
+                            <div class="task-item">
+                                <span><i class="fa-solid fa-check"></i> Notifications</span>
+                                <small>20 détails</small>
+                            </div>
+
+                            <div class="task-item">
+                                <span><i class="fa-solid fa-check"></i> Synchronisation</span>
+                                <small>22 détails</small>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card purple-card">
+
+                        <div class="card-header">
+                            <h4>MES ÉVÈNEMENTS</h4>
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+
+                        <div class="calendar-preview">
+
+                            <div class="calendar-top">
+                                <span>Lun</span>
+                                <span>Mar</span>
+                                <span>Mer</span>
+                                <span>Jeu</span>
+                                <span>Ven</span>
+                                <span>Sam</span>
+                                <span>Dim</span>
+                            </div>
+
+                            <div class="calendar-body">
+                                <div></div>
+                                <div class="event blue"></div>
+                                <div></div>
+                                <div class="event pink"></div>
+                                <div></div>
+                                <div class="event yellow"></div>
+                                <div></div>
+
+                                <div class="event purple"></div>
+                                <div></div>
+                                <div></div>
+                                 <div class="event cyan"></div>
+                                <div></div>
+                                <div></div>
+                                <div class="event orange"></div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card blue-card">
+
+                        <div class="card-header">
+                            <h4>MES CONTACTS</h4>
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <div class="contact-list">
+
+                            <div class="contact-item">
+                                <div class="contact-left">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+                                    <div>
+                                        <h5>André Gautier</h5>
+                                        <span>Professionnel</span>
+                                    </div>
+                                </div>
+
+                                <button>Envoyer</button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-left">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+                                    <div>
+                                        <h5>Sonia Samira</h5>
+                                        <span>Collaboratrice</span>
+                                    </div>
+                                </div>
+
+                                <button>Envoyer</button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-left">
+                                    <img src="https://randomuser.me/api/portraits/men/21.jpg" alt="">
+                                    <div>
+                                        <h5>Roland Dubois</h5>
+                                        <span>Développeur</span>
+                                    </div>
+                                </div>
+
+                                <button>Envoyer</button>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script7.js"></script>
+</body>
+</html>

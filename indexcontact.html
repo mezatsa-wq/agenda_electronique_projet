@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Agenda - Contacts</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="stylecontact.css">
+</head>
+<body>
+
+    <div class="background-blur"></div>
+
+    <div class="container">
+         <aside class="sidebar">
+
+            
+
+            <ul class="menu">
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-house"></i>
+                        Tableau de Bord
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-regular fa-calendar"></i>
+                        Mon Agenda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Mes Tâches
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        Mes Évènements
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="#">
+                        <i class="fa-regular fa-user"></i>
+                        Mes Contacts
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        Sauvegardes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-gear"></i>
+                        Paramètres
+                    </a>
+                </li>
+            </ul>
+
+        </aside>
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo-box">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-address-book"></i>
+                </div>
+
+                <div>
+                    <h1>AURA CONTACTS</h1>
+                    <span>Gestion Professionnelle</span>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Rechercher un contact...">
+            </div>
+
+        </header>
+
+
+        <!-- MAIN -->
+        <main class="main-grid">
+
+            <!-- FORMULAIRE -->
+            <section class="form-section">
+
+                <div class="section-title">
+                    <h2>
+                        <i class="fa-solid fa-user-plus"></i>
+                        Ajouter un Contact
+                    </h2>
+                </div>
+
+                <form id="contactForm">
+
+                    <div class="input-group">
+                        <label>Nom complet</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Téléphone</label>
+                        <input type="text" id="phone" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Profession</label>
+                        <input type="text" id="profession" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Photo URL</label>
+                        <input type="text" id="photo" placeholder="https://...">
+                    </div>
+
+                    <button type="submit" class="save-btn">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        Enregistrer le contact
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- CONTACTS -->
+            <section class="contacts-section">
+
+                <div class="contacts-header">
+                    <h2>MES CONTACTS</h2>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div id="contactsContainer" class="contacts-container">
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="indexcontact.js"></script>
+</body>
+</html>
